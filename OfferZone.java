@@ -1,4 +1,4 @@
-import java.util.HashSet;
+import java.util.*;
 
 public class OfferZone {
     private HashSet<String> validPromoCodes = new HashSet<>();

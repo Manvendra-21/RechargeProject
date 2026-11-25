@@ -1,5 +1,4 @@
-import java.util.Collection;
-import java.util.HashMap;
+import java.util.*;
 
 public class UserDatabase {
     private HashMap<String, UserAccount> users = new HashMap<>();

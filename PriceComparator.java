@@ -1,4 +1,4 @@
-import java.util.Comparator;
+import java.util.*;
 
 public class PriceComparator implements Comparator<Plan> {
     @Override

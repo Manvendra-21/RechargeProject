@@ -1,6 +1,4 @@
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.TreeSet;
+import java.util.*;
 
 public class PlanCatalog {
     private ArrayList<Plan> planList = new ArrayList<>();

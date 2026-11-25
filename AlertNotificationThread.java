@@ -1,4 +1,4 @@
-import java.util.PriorityQueue;
+import java.util.*;
 
 public class AlertNotificationThread extends Thread {
     private PriorityQueue<String> alertQueue = new PriorityQueue<>();
