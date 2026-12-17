@@ -12,7 +12,7 @@ public class MainApp {
         AccountLockManager lockManager = new AccountLockManager();
 
         RechargeService rechargeService = new RechargeService(userDb, catalog, offerZone, history);
-        UsageService usageService = new UsageService(lockManager);
+        UsageService usageService = new UsageService(lockManager, userDb);
 
         // Start Background Daemon Threads
         AlertNotificationThread alertThread = new AlertNotificationThread();
@@ -105,6 +105,7 @@ public class MainApp {
                     case "9":
                         ThreadStatusMonitor.printThreadStates(resetThread, expiryThread, alertThread);
                         AdminReport.printPlanComparisonMatrix();
+                        StreamReportService.generateAdminAnalytics(userDb, history);
                         break;
 
                     case "10":

@@ -26,6 +26,7 @@ public class RechargeService {
 
         user.setWalletBalance(user.getWalletBalance() - finalPrice);
         plan.applyBenefit(user);
+        userDb.syncUserToDB(user); // Persist updated wallet, validity & daily data in MySQL
 
         Transaction txn = new Transaction(mobile, plan.getPlanName(), finalPrice);
         history.addTransaction(txn);
